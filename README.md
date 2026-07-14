@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi there 👋 I'm Muhammad Hussain
 
-<!--
-**hussain24/hussain24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Engineering Team Lead | .NET | AWS | AI | Cloud Architecture
 
-Here are some ideas to get you started:
+I'm a software engineer passionate about designing scalable enterprise applications, cloud-native architectures, and AI-powered solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as a .NET Team Lead where I design and build enterprise-grade systems using modern Microsoft technologies and AWS Cloud.
+
+---
+
+## 🚀 What I'm currently working on
+
+- 🏗 Building **OpenEnterprise**
+- ☁️ Cloud Native Architecture
+- 🤖 AI Powered Applications
+- 📱 Cross-platform Mobile Solutions
+- ⚡ High Performance APIs
+- 🧩 Distributed Systems
+
+---
+
+## 💻 Tech Stack
+
+### Backend
+
+- .NET
+- ASP.NET Core
+- C#
+- Entity Framework
+- Dapper
+- SQL Server
+
+### Frontend
+
+- Angular
+- TypeScript
+- HTML
+- CSS
+- Bootstrap
+
+### Cloud
+
+- AWS
+- Docker
+- Kubernetes
+- GitHub Actions
+
+### Mobile
+
+- Xamarin
+
+---
+
+## 🎯 2026 Goals
+
+- Build a world-class open-source project
+- Publish technical articles
+- Contribute consistently to open source
+- Share architecture knowledge
+- Grow the engineering community
+
+---
+
+## 📫 Connect with me
+
+LinkedIn:
+(Add your LinkedIn URL)
+
+GitHub:
+https://github.com/hussain24
